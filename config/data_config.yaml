@@ -1,0 +1,83 @@
+# Data Configuration for Scientific Paper Classification System
+
+# Dataset Configuration
+dataset:
+  total_papers: 5000
+  categories: 5
+  subcategories: 36
+
+# File Paths
+paths:
+  raw_data: 'data/raw/'
+  processed_data: 'data/processed/'
+  external_data: 'data/external/'
+  models: 'models/'
+
+# Data Generation
+generation:
+  title_length: [30, 100]
+  abstract_length: [200, 600]
+  authors_range: [1, 4]
+  pages_range: [5, 25]
+  citations_range: [0, 500]
+  downloads_range: [100, 10000]
+
+# Data Validation
+validation:
+  required_fields: ['title', 'abstract', 'category']
+  max_title_length: 200
+  max_abstract_length: 1000
+
+# Preprocessing
+preprocessing:
+  lowercase: true
+  remove_special_chars: true
+  remove_punctuation: true
+  normalize_whitespace: true
+  lemmatize: true
+  remove_stopwords: true
+
+# Domain Keywords
+domain_keywords:
+  computer_science:
+    - 'algorithm'
+    - 'machine learning'
+    - 'neural'
+    - 'deep'
+    - 'ai'
+    - 'computer'
+    - 'software'
+
+  mathematics:
+    - 'theorem'
+    - 'proof'
+    - 'equation'
+    - 'analysis'
+    - 'algebra'
+    - 'topology'
+
+  physics:
+    - 'quantum'
+    - 'particle'
+    - 'wave'
+    - 'energy'
+    - 'field'
+    - 'mechanics'
+    - 'physics'
+
+  biology:
+    - 'gene'
+    - 'protein'
+    - 'dna'
+    - 'rna'
+    - 'cell'
+    - 'molecular'
+    - 'evolution'
+
+  engineering:
+    - 'engineering'
+    - 'design'
+    - 'manufacturing'
+    - 'process'
+    - 'system'
+    - 'control'

@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  paper-classifier:
+    build: ./deployment/docker
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./models/production:/app/models/production
+      - ./config:/app/config
+      - ./data:/app/data
+    environment:
+      - PYTHONPATH=/app
+    restart: unless-stopped
